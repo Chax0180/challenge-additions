@@ -23,3 +23,4 @@ type: ShockMine
   silicon/10
   lead/30
   ]
+floating: true
