@@ -16,11 +16,21 @@ type: ShockMine
     splashDamageRadius: 30
     killShooter: true
     status: blasted
-    hitEffect: blastExplosion
+    hitEffect: massiveExplosion
   }
+destroyBullet: {
+    type: ExplosionBulletType
+    splashDamage: 300
+    splashDamageRadius: 30
+    killShooter: true
+    status: blasted
+    hitEffect: massiveExplosion
+}
   requirements: [
   metaglass/20
   silicon/10
   lead/30
   ]
 floating: true
+requiresWater: true
+placeableLiquid: true
