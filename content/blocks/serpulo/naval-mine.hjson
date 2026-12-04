@@ -31,7 +31,6 @@ destroyBullet: {
     armorMultiplier: 0.25
     killShooter: true
     status: blasted
-    hitEffect: massiveExplosion
 }
   requirements: [
   metaglass/20
