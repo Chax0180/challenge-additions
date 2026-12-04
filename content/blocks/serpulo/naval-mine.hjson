@@ -1,6 +1,6 @@
 type: ShockMine
   name: Naval Mine
-  description: Explodes when bumped by ground and naval units, dealing heavy damage.
+  description: Explodes upon contact with an enemy unit, dealing heavy damage. Requires an empty area to be placed.
   size: 6
   hasShadow: false
   health: 10
@@ -10,17 +10,16 @@ type: ShockMine
   tendrils: 0
   category: effect
   research: shock-mine
-  bullet: {
+bullet: {
     type: ExplosionBulletType
-    splashDamage: 300
-    splashDamageRadius: 30
+    splashDamage: 0
+    splashDamageRadius: 0
+    damage: 0
     killShooter: true
-    status: blasted
-    hitEffect: massiveExplosion
-  }
+}
 destroyBullet: {
     type: ExplosionBulletType
-    splashDamage: 300
+    splashDamage: 500
     splashDamageRadius: 30
     killShooter: true
     status: blasted
