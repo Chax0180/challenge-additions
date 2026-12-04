@@ -1,11 +1,11 @@
-type: ShockMine
+etype: ShockMine
   name: Naval Mine
   description: Explodes upon contact with an enemy unit, dealing heavy damage. Requires an empty area to be placed.
   size: 6
   hasShadow: false
   health: 10
-  damage: 500
-  tileDamage: 500
+  damage: 800
+  tileDamage: 800
   length: 0
   tendrils: 0
   category: effect
@@ -19,7 +19,7 @@ bullet: {
 }
 destroyBullet: {
     type: ExplosionBulletType
-    splashDamage: 500
+    splashDamage: 800
     splashDamageRadius: 30
     armorMultiplier: 0.25
     killShooter: true
@@ -28,8 +28,8 @@ destroyBullet: {
 }
   requirements: [
   metaglass/20
-  silicon/10
-  lead/30
+  silicon/15
+  lead/50
   ]
 floating: true
 requiresWater: true
