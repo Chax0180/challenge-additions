@@ -13,8 +13,14 @@ type: ShockMine
   breakable: false
   baseShake: 5
   instantDeconstruct: true
-  breakEffect: dynamicExplosion
-  destroyEffect: dynamicExplosion
+  breakEffect: {
+type: dynamicExplosion
+size: 2
+}
+  destroyEffect: {
+type: dynamicExplosion
+size: 2
+}
   breakSound: explosionMissile
   destroySound: explosionMissile
 bullet: {
