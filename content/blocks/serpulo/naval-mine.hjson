@@ -21,6 +21,7 @@ destroyBullet: {
     type: ExplosionBulletType
     splashDamage: 500
     splashDamageRadius: 30
+    armorMultiplier: 0.25
     killShooter: true
     status: blasted
     hitEffect: massiveExplosion
