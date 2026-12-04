@@ -5,8 +5,8 @@ type: ShockMine
   health: 10
   damage: 300
   tileDamage: 400
-  length: 24
-  tendrils: 6
+  length: 1
+  tendrils: 0
   category: effect
   research: shock-mine
   bullet: {
