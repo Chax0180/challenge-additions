@@ -4,8 +4,8 @@ type: ShockMine
   size: 6
   hasShadow: false
   health: 10
-  damage: 300
-  tileDamage: 400
+  damage: 500
+  tileDamage: 500
   length: 0
   tendrils: 0
   category: effect
