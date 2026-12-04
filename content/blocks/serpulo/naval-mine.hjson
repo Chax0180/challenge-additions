@@ -1,11 +1,12 @@
 type: ShockMine
   name: Naval Mine
   description: Explodes when bumped by ground and naval units, dealing heavy damage.
+  size: 2
   hasShadow: false
   health: 10
   damage: 300
   tileDamage: 400
-  length: 1
+  length: 0
   tendrils: 0
   category: effect
   research: shock-mine
@@ -15,6 +16,7 @@ type: ShockMine
     splashDamageRadius: 30
     killShooter: true
     status: blasted
+    hitEffect: blastExplosion
   }
   requirements: [
   metaglass/20
