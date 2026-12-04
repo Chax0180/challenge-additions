@@ -14,11 +14,11 @@ type: ShockMine
   baseShake: 5
   instantDeconstruct: true
   breakEffect: {
-type: dynamicExplosion
+type: explosionEffect
 size: 2
 }
   destroyEffect: {
-type: dynamicExplosion
+type: explosionEffect
 size: 2
 }
   breakSound: explosionMissile
