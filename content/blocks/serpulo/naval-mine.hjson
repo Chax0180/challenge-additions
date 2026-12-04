@@ -1,4 +1,4 @@
-etype: ShockMine
+type: ShockMine
   name: Naval Mine
   description: Explodes upon contact with an enemy unit, dealing heavy damage. Requires an empty area to be placed. Explodes when deconstructed.
   size: 6
