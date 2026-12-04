@@ -1,7 +1,7 @@
 type: ShockMine
   name: Naval Mine
   description: Explodes when bumped by ground and naval units, dealing heavy damage.
-  size: 2
+  size: 6
   hasShadow: false
   health: 10
   damage: 300
